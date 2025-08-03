@@ -1,0 +1,92 @@
+body{
+    padding-right: 10px;
+    padding-bottom: 20px;
+    background-color: rgb(151, 151, 151);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+h1{
+    text-align: center;
+}
+.navbar{
+    background-color: rgba(80, 2, 153, 0.336);
+    max-width: 100%;
+    padding: 02px 0px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    border: 10px;
+    border-radius: 5px;
+    position: relative;
+    z-index: 1000px;
+
+}
+.navbar-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu{
+    font-size: 30px;
+    cursor: pointer;
+}
+.icon{
+    font-weight: bold;
+    font-size: 20px;
+    text-align: center;
+    margin-right: 10px;
+}
+.icon-btn{
+    display: flex;
+    align-items: center;
+}
+.slipknot img{
+    width: 600px;
+    height: auto;
+    margin: auto;
+    display: block;
+}
+thead{
+    font-size: 20px;
+    font-family: "Oswald",sans-serif;
+
+}
+th{
+    border: 1px solid black;
+    border-radius: 05px;
+    text-align: center;
+    border-spacing: 10px;
+    font-family: "Montserrat",sans-serif;
+}
+td{
+    border: 1px solid black;
+    border-radius: 05px;
+    text-align: center;
+    border-spacing: 10px;
+    font-family: "Montserrat",sans-serif;
+}
+.tabela{
+    width: 50%;
+    background-color: rgba(161, 98, 4, 0.336);
+    margin: 0 auto;
+}
+footer{
+    background-color: rgba(80, 2, 153, 0.336);
+    max-width: 100%;
+}
+ @media(max-width: 600px){
+
+    body{
+        padding: 20px;
+    }
+
+    .slipknot img{
+        width: 100%;
+        max-width: 100%;
+    }
+    
+    .tabela{
+        width: 50%;
+        margin: 0 auto;
+    }
+ }
